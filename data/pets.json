@@ -1,0 +1,53 @@
+[
+  {
+    "id": "pet1",
+    "name": "Buddy",
+    "species": "Dog",
+    "breed": "Golden Retriever",
+    "birth_date": null,
+    "weight_kg": 25.5,
+    "color": "",
+    "gender": "",
+    "health_record": {
+      "vaccinations": [],
+      "medications": [],
+      "weight_history": [],
+      "vet_visits": [],
+      "allergies": [],
+      "chronic_conditions": [],
+      "microchip_id": "",
+      "insurance_provider": "",
+      "emergency_contact": ""
+    }
+  },
+  {
+    "id": "3438a793-cc7c-45dd-a1fd-8c93f5a8823d",
+    "name": "Rocky",
+    "species": "Dog",
+    "breed": "Golden Retriever",
+    "birth_date": "2023-04-12T00:00:00",
+    "weight_kg": 0.0,
+    "color": "Husky",
+    "gender": "Male",
+    "health_record": {
+      "vaccinations": [
+        {
+          "id": "9be4a5e6-71c0-4320-a0fc-e62561d6d192",
+          "name": "HIV",
+          "date_administered": "2026-04-26T00:00:00",
+          "next_due_date": "2026-04-28T00:00:00",
+          "administered_by": "Doctor",
+          "notes": "dsadjas"
+        }
+      ],
+      "medications": [],
+      "weight_history": [],
+      "vet_visits": [],
+      "allergies": [],
+      "chronic_conditions": [],
+      "microchip_id": "",
+      "insurance_provider": "",
+      "emergency_contact": ""
+    }
+  }
+]

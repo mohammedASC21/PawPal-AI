@@ -1,0 +1,14 @@
+[
+  {
+    "id": "df34d16e-f1be-4ffb-b076-b4bc986c6038",
+    "date": "2026-04-26T00:00:00",
+    "category": "food",
+    "description": "dscd",
+    "amount": 100.0,
+    "pet_id": "3438a793-cc7c-45dd-a1fd-8c93f5a8823d",
+    "vendor": "",
+    "tax_deductible": true,
+    "recurring": true,
+    "recurring_frequency": "monthly"
+  }
+]

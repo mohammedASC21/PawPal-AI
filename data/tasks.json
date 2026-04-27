@@ -1,0 +1,57 @@
+[
+  {
+    "id": "c263a70e-a083-47b3-8d90-fe69195863a6",
+    "title": "Feed dinner",
+    "description": "Provide evening meal",
+    "due_date": "2026-04-27T19:00:00",
+    "pet_id": "pet1",
+    "duration_minutes": 20,
+    "priority": "high",
+    "frequency": "once",
+    "completed": false
+  },
+  {
+    "id": "f2539640-16e8-4256-838f-3117a2730694",
+    "title": "Evening walk",
+    "description": "Take pet outside for exercise and bathroom break",
+    "due_date": "2026-04-27T18:00:00",
+    "pet_id": "pet1",
+    "duration_minutes": 20,
+    "priority": "high",
+    "frequency": "once",
+    "completed": false
+  },
+  {
+    "id": "fa549651-b829-4292-a03f-eeb4493407e7",
+    "title": "Playtime",
+    "description": "Interactive play session with pet",
+    "due_date": "2026-04-27T16:00:00",
+    "pet_id": "pet1",
+    "duration_minutes": 20,
+    "priority": "medium",
+    "frequency": "once",
+    "completed": false
+  },
+  {
+    "id": "6922d076-73b2-42ea-a7f0-6a4a430baf28",
+    "title": "Vet appointment",
+    "description": "Take pet to veterinarian",
+    "due_date": "2026-04-27T14:00:00",
+    "pet_id": "pet1",
+    "duration_minutes": 20,
+    "priority": "high",
+    "frequency": "once",
+    "completed": false
+  },
+  {
+    "id": "509bdc8a-af21-4635-b7de-283710a7be21",
+    "title": "Health check",
+    "description": "Monitor pet's overall health",
+    "due_date": "2026-04-27T13:00:00",
+    "pet_id": "pet1",
+    "duration_minutes": 10,
+    "priority": "high",
+    "frequency": "once",
+    "completed": false
+  }
+]

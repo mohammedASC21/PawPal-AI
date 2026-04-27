@@ -1,0 +1,12 @@
+{
+  "id": "owner1",
+  "name": "John Doe",
+  "email": "john@example.com",
+  "notifications_enabled": true,
+  "notification_preferences": {
+    "email_reminders": true,
+    "task_reminders": true,
+    "health_reminders": true,
+    "expense_alerts": false
+  }
+}

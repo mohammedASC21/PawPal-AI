@@ -1,0 +1,30 @@
+[
+  {
+    "id": "medication_safety_001",
+    "category": "medicine",
+    "title": "Medication Safety",
+    "content": "Pet medication tasks should be treated as high priority. Owners should follow veterinarian instructions and medication labels. The system should not suggest new dosages or medical changes.",
+    "source": "FDA / AVMA"
+  },
+  {
+    "id": "feeding_001",
+    "category": "feeding",
+    "title": "Feeding Reminder",
+    "content": "Feeding tasks should be scheduled consistently. Fresh water should be available, and food/water dishes should be kept clean.",
+    "source": "ASPCA"
+  },
+  {
+    "id": "walking_001",
+    "category": "walking",
+    "title": "Exercise and Walking",
+    "content": "Dogs need exercise for physical health and mental stimulation. Exercise needs vary by breed, age, and health.",
+    "source": "ASPCA"
+  },
+  {
+    "id": "grooming_001",
+    "category": "grooming",
+    "title": "Grooming Reminder",
+    "content": "Frequent brushing can help keep dogs clean and reduce shedding. Owners should check for fleas and ticks during warm weather.",
+    "source": "ASPCA"
+  }
+]
